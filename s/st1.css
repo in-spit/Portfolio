@@ -239,7 +239,7 @@ body {
 .terminal-wrap { min-width: 0; }
 
 .terminal {
-  min-height: 370px;
+  min-height: 170px;
   border: 1px solid rgba(125,184,189,.48);
   background: rgba(17,32,39,.84);
   backdrop-filter: blur(3px);
